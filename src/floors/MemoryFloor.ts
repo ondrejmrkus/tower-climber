@@ -48,12 +48,12 @@ export class MemoryFloor extends FloorBase {
     this.spawnY = this.yOffset + 665;
 
     const cols = 3;
-    const rows = this.difficulty.getLevel() > 0.6 ? 5 : 4;
-    const startY = 580;
-    const rowSpacing = 85;
-    const colSpacing = 110;
+    const rows = this.difficulty.getLevel() > 0.6 ? 4 : 3;
+    const startY = 560;
+    const rowSpacing = 100;
+    const colSpacing = 130;
     const startX = W / 2 - (cols - 1) * colSpacing / 2;
-    const platW = 80;
+    const platW = 70;
 
     // Generate safe path with adjacency constraint (max 1 column apart)
     const safePath: number[] = [];
