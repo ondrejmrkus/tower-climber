@@ -86,7 +86,6 @@ export class MemoryFloor extends FloorBase {
     this.addPlatform(W / 2, startY - rows * rowSpacing, 140, 16);
     this.createExitZone(W / 2, startY - rows * rowSpacing - 40, 120, 30);
 
-    this.addText(W / 2, 650, 'Remember the green path!', { fontSize: '12px', color: '#aaaaaa' });
 
     this.revealTimer = 0;
   }
@@ -136,7 +135,6 @@ export class MemoryFloor extends FloorBase {
     this.addPlatform(W / 2, startY - rows * rowSpacing, 140, 16);
     this.createExitZone(W / 2, startY - rows * rowSpacing - 40, 120, 30);
 
-    this.addText(W / 2, 640, 'Watch carefully!', { fontSize: '12px', color: '#aaaaaa' });
     this.revealTimer = 0;
   }
 

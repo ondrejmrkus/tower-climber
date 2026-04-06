@@ -31,9 +31,6 @@ export class ChoiceFloor extends FloorBase {
     this.objects.push(wallRect);
 
     // Clear labels and instructions
-    this.addText(W * 0.25, 660, 'EASY', { fontSize: '18px', color: '#2ecc71' });
-    this.addText(W * 0.75, 660, 'HARD', { fontSize: '18px', color: '#e74c3c' });
-    this.addText(W / 2, 640, 'Walk left or right, then jump up!', { fontSize: '11px', color: '#888888' });
 
     // Arrows pointing left and right on the ground
     const arrowL = this.scene.add.triangle(W * 0.12, this.yOffset + 665, 12, 0, 0, 8, 12, 16, 0x2ecc71, 0.5);

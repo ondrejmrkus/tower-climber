@@ -75,7 +75,6 @@ export class PuzzleFloor extends FloorBase {
       this.addSwitch(380, 498, 2);
     }
 
-    this.addText(W / 2, 300, 'Activate the switches!', { fontSize: '12px', color: '#aaaaaa' });
 
     // Exit is directly above the gate — accessible once gate disappears
     this.createExitZone(W / 2, 160, 160, 30);
@@ -132,7 +131,6 @@ export class PuzzleFloor extends FloorBase {
     // Exit platform above bridge
     this.addPlatform(W / 2, 220, 140, 18);
 
-    this.addText(W / 2, 500, 'Push the block onto the plate!', { fontSize: '11px', color: '#aaaaaa' });
     this.createExitZone(W / 2, 180, 140, 30);
   }
 
